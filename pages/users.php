@@ -19,7 +19,7 @@ $carts = json_decode(file_get_contents("https://dummyjson.com/carts"), true)['ca
 
 </head>
 <body>
-
+    
 <nav class="dash-navbar">
     <div class="dash-nav-left">
         <div class="dash-logo">Data<span>Hub</span></div>
@@ -27,7 +27,7 @@ $carts = json_decode(file_get_contents("https://dummyjson.com/carts"), true)['ca
             <li><a href="dashboard.php"><i class="fa-solid fa-house" style="color: #2563eb;"></i> Dashboard</a></li>
             <li><a href="products.php"><i class="fa-solid fa-bag-shopping" style="color: #2563eb;"></i> Products</a></li>
             <li><a href="users.php" class="active"><i class="fa-solid fa-users" style="color: #2563eb;"></i> Users</a></li>
-            <li><a href="posts.php"><i class="fa-solid fa-align-right" style="color: #2563eb;"></i> Posts</a></li>
+            <li><a href="posts.php"><i class="fa-solid fa-newspaper" style="color: #2563eb;"></i> Posts</a></li>
         </ul>
     </div>
     <div class="dash-nav-right">

@@ -55,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <!-- Visual side -->
     <section class="auth-visual">
         <div class="auth-visual-content">
-            <img src="../Assets/undraw_sign-here_lxua.svg" alt="Sign Up Illustration" class="auth-visual-image">
+            <img src="../Assets/Images/undraw_sign-here_lxua.svg" alt="Sign Up Illustration" class="auth-visual-image">
             <h2>Start exploring live API data</h2>
             <p>Create your account and get instant access to products, users, carts, and posts from DummyJSON.</p>
         </div>
