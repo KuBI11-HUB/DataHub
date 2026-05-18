@@ -15,7 +15,8 @@ $posts = json_decode(file_get_contents("https://dummyjson.com/posts?limit=20"), 
     <title>Posts — DataHub</title>
     <link rel="stylesheet" href="../Assets/CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+    <link rel="icon" type="image/x-icon" href="Assets/Images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="../Assets/Images/favicon.ico">
 </head>
 <body>
 
@@ -40,7 +41,7 @@ $posts = json_decode(file_get_contents("https://dummyjson.com/posts?limit=20"), 
 
 <div class="page-wrap">
     <div class="page-header">
-        <h1><i class="fa-solid fa-align-right" style="color: #2563eb;"></i> Posts</h1>
+        <h1><i class="fa-solid fa-newspaper" style="color: #2563eb;"></i> Posts</h1>
         <p>Showing <?= count($posts) ?> posts from DummyJSON API</p>
     </div>
 

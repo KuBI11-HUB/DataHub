@@ -16,7 +16,7 @@ $carts = json_decode(file_get_contents("https://dummyjson.com/carts"), true)['ca
     <title>Users — DataHub</title>
     <link rel="stylesheet" href="../Assets/CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+    <link rel="icon" type="image/x-icon" href="../Assets/Images/favicon.ico">
 </head>
 <body>
     

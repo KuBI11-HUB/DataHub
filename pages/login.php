@@ -45,7 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Sign In — DataHub</title>
     <link rel="stylesheet" href="../Assets/CSS/style.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+    <link rel="icon" type="image/x-icon" href="Assets/Images/favicon.ico">
 </head>
 <body>
 <main class="auth-page">
@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <section class="auth-form-wrap" style="border-left:none; border-right:1px solid var(--border);">
         <div class="auth-form-inner">
             <div class="auth-brand">Data<span>Hub</span></div>
-            <h1 class="auth-title">Welcome back</h1>
+            <h1 class="auth-title">Welcome back!</h1>
             <p class="auth-sub">Sign in to access your dashboard</p>
 
             <?php if ($error): ?>

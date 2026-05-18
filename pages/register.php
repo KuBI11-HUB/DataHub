@@ -48,6 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign Up — DataHub</title>
     <link rel="stylesheet" href="../Assets/CSS/style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/Images/favicon.ico">
 </head>
 <body>
 <main class="auth-page">
